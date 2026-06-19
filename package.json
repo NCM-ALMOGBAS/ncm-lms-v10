@@ -1,0 +1,1 @@
+{"name":"ncm-lms-v10-enterprise","version":"10.0.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"express":"latest","multer":"latest","nodemailer":"latest"},"engines":{"node":">=18"}}
